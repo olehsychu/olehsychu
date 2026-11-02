@@ -12,7 +12,7 @@ generator/main/public/icons/skills/css3-colored.svg" alt="CSS3" title="CSS3" wid
 </p>
 
 # Career Skills Development Plan in "Computer Science"
-## Stage 1. Python Basics (1-2 місяці)
+## Stage 1. Python Basics (1-2 month)
 ### Python
 Learn: variables and data types, operators, if/else conditions, for and while loops, functions, lists, dictionaries, sets, tuples, file handling, error handling (try/except), modules, and packages.
 Practice: Write a calculator, currency converter, number guessing game, To-Do list manager, and text file parser.
@@ -24,23 +24,23 @@ Learn: arrays (lists), stacks, queues, dictionaries (HashMap), sets, sorting, se
 Practice: Solve problems on LeetCode, Codewars, and HackerRank.
 
 Goal: Solve 100–150 beginner-level problems.
-## Stage 3. Git and GitHub (2-3 тижні)
+## Stage 3. Git and GitHub (2-3 weeks)
 Learn: arrays (lists), stacks, queues, dictionaries (HashMap), sets, sorting, searching, recursion, and algorithm complexity (Big O).
 Practice: Solve problems on LeetCode, Codewars, and HackerRank.
 Goal: Solve 100–150 beginner-level problems.
-## Stage 4. Web Development Basics (1-2 місяці)
+## Stage 4. Web Development Basics (1-2 month)
 HTML: Learn tags, forms, tables, and semantic HTML.
 CSS: Learn selectors, Flexbox, Grid, and responsive design.
 JavaScript (basics): Learn variables, functions, the DOM, events, and the Fetch API.
 Practice: Create a landing page, a portfolio, and a personal website.
-## Stage 5. Databases (3-4 тижні) SQL
+## Stage 5. Databases (3-4 weeks) SQL
 Learn: SQL, SELECT, INSERT, UPDATE, DELETE, JOIN, GROUP BY, ORDER BY, and PostgreSQL.
 Learn how to create tables, establish relationships between tables, use indexes, and perform backups.
 Practice: Create databases for a store, a library, and an order management system.
-## Етап 6. Django (2-3 місяці)
+## Етап 6. Django (2-3 month)
 Learn the basics of Django, installing Django, projects and applications, URLs, views, templates, databases, models, ORM, and migrations.
 Advanced topics: Authentication, authorization, forms, CBVs, middleware, signals, Django Admin, APIs, Django REST Framework, JWT, and CRUD APIs.
-## Stage 7. Real-World Projects(2 місяці)
+## Stage 7. Real-World Projects(2 month)
 Project #1: To-Do App
 Features: registration, authentication, and CRUD operations for tasks.
 Project #2: Online Store
