@@ -41,9 +41,7 @@ Practice: Create databases for a store, a library, and an order management syste
 Learn the basics of Django, installing Django, projects and applications, URLs, views, templates, databases, models, ORM, and migrations.
 Advanced topics: Authentication, authorization, forms, CBVs, middleware, signals, Django Admin, APIs, Django REST Framework, JWT, and CRUD APIs.
 ## Stage 7. Real-World Projects(2 month)
-Project #1: To-Do App
-Features: registration, authentication, and CRUD operations for tasks.
-Project #2: Online Store
+Project #1: Online Store
 Features: product catalog, shopping cart, orders, and user profile.
-Project #3: Blog
-Features: articles, comments, search, and categories.
+Project #2: aliens game
+Features: , collision detection, score tracking, and game progression, player movement.
